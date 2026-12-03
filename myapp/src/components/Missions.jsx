@@ -50,9 +50,9 @@ const MISSIONS = [
         title: "MostaMemo",
         category: "Real-Time Communication & Media Streaming",
         tag: "LIVE VIDEO, WEBSITE",
-        brief: "I made this website with the idea of omegle + tinder vibes , where dating with video call basically, might deploy very soon",
+        brief: "I made this website with the idea of omegle + tinder vibes with features like the original single calls and added with group calls,current project im working on.",
         stack: ["React", "WebSockets", "webRTC"],
-        link: "https://github.com/Yong-Jians/Omegle-Inspired-Video-Call-App",
+        link: "https://nosta-memo.vercel.app",
     },
     {
         id: "mediasoup",
